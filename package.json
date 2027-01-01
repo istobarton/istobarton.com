@@ -10,7 +10,7 @@
     "resume-pdf": "node scripts/resume-pdf.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "linkinator": "8.1.0",
     "serve": "14.2.8"
   },
